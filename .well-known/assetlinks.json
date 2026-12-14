@@ -1,12 +1,26 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.souaissia.graphical",
       "sha256_cert_fingerprints": [
         "E8:DD:9F:7D:62:04:7D:BF:9A:46:9D:E0:1B:24:2B:E0:E3:D6:F1:7C:52:CE:C5:2D:0F:BD:B7:56:D4:C3:C1:65",
         "5E:0B:FC:0D:4F:10:A3:CD:0C:EB:85:12:43:7C:AD:FD:D9:70:A0:A5:B5:26:BF:2C:0A:AC:24:21:18:FB:49:D8"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.souaissia.physlab",
+      "sha256_cert_fingerprints": [
+        "12:D0:2E:1C:F6:92:FE:27:6C:6D:3E:32:93:16:F8:C7:8F:9C:DB:55:1A:19:EA:F6:D8:CF:D4:D2:FF:25:39:EE"
       ]
     }
   }
