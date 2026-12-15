@@ -20,6 +20,8 @@
       "namespace": "android_app",
       "package_name": "com.souaissia.physlab",
       "sha256_cert_fingerprints": [
+        "22:B6:4A:C7:B9:E9:6D:1B:BB:52:75:32:59:93:B2:F1:6E:E1:8E:F7:9E:FA:36:6B:6E:90:EC:63:8E:04:41:35",
+        "6E:1E:B1:DC:5B:FC:57:63:2C:0F:3C:8F:75:9A:C4:23:23:64:3B:53:8D:F9:DB:10:C5:A8:4A:46:47:4F:36:0A",
         "A9:86:DB:2A:FC:78:6A:3F:0B:08:7F:B0:3D:FA:D5:2A:E2:BA:25:64:BD:60:A7:37:DD:28:D3:7E:1E:C6:88:B3",
         "12:D0:2E:1C:F6:92:FE:27:6C:6D:3E:32:93:16:F8:C7:8F:9C:DB:55:1A:19:EA:F6:D8:CF:D4:D2:FF:25:39:EE"
       ]
