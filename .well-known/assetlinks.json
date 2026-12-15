@@ -24,5 +24,17 @@
         "12:D0:2E:1C:F6:92:FE:27:6C:6D:3E:32:93:16:F8:C7:8F:9C:DB:55:1A:19:EA:F6:D8:CF:D4:D2:FF:25:39:EE"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.souaissia.physlab.direct",
+      "sha256_cert_fingerprints": [
+        "12:D0:2E:1C:F6:92:FE:27:6C:6D:3E:32:93:16:F8:C7:8F:9C:DB:55:1A:19:EA:F6:D8:CF:D4:D2:FF:25:39:EE"
+      ]
+    }
   }
 ]
