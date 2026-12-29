@@ -1,0 +1,15 @@
+{
+  "name": "كواكب البكالوريا",
+  "short_name": "كواكب البكالوريا",
+  "description": "لعبة مراجعة للبكالوريا في الرياضيات والعلوم الطبيعية والفيزياء، من إعداد الأستاذ سوايسية هشام",
+  "lang": "ar", "dir": "rtl",
+  "id": "./", "start_url": "./", "scope": "./",
+  "display": "standalone", "orientation": "portrait",
+  "background_color": "#0b1626", "theme_color": "#0f1c2e",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
